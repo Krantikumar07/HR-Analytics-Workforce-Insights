@@ -5,7 +5,7 @@
 > **People analytics dashboard in Power BI examining workforce headcount, attrition trends, department distribution, and employee retention factors.**
 
 ## 🖼️ Project Preview
-![HR Analytics & Workforce Insights Preview](project-preview.png)
+![HR Analytics & Workforce Insights Preview](project-preview.jpg)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Raw HR records contained employee attributes and exit data without clear visibility into attrition hotspots or department trends.
